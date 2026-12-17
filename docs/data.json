@@ -1,10 +1,10 @@
 {
-  "total": 17864,
+  "total": 17883,
   "avg_confidence": 0.42,
   "categories": {
     "Application": 1292,
     "Finance": 1126,
-    "Other": 10164,
+    "Other": 10183,
     "Spam": 4227,
     "Networking": 930,
     "Rejection": 14,
@@ -14,16 +14,16 @@
     "Application - application received or under review": 2
   },
   "priorities": {
-    "LOW": 16416,
+    "LOW": 16435,
     "MEDIUM": 1350,
     "HIGH": 98
   },
   "confidence_distribution": {
-    "0.0-0.3": 8950,
+    "0.0-0.3": 8969,
     "0.3-0.5": 1,
     "0.5-0.7": 75,
     "0.7-0.9": 6140,
     "0.9-1.0": 2698
   },
-  "last_updated": "2026-12-16 23:41 IST"
+  "last_updated": "2026-12-17 04:06 IST"
 }
